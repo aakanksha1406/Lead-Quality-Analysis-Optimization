@@ -47,15 +47,13 @@ Lead quality was evaluated using four outcome categories: **Closed**, **Good** (
 
 - **Microsoft Excel:** Data profiling, cleaning, categorical standardization and scenario calculations.
 - **Power BI:** Data modelling, DAX measures, exploratory analysis and interactive dashboards.
-- **Statistical analysis:** Exploratory chi-square and directional trend tests on the original dataset.
-
 ### Analytical Workflow
 
 ```mermaid
 flowchart LR
     A[Raw lead data] --> B[Excel cleaning and validation]
     B --> C[Power BI data model and DAX measures]
-    C --> E[Segment analysis]
+    C --> D[Segment analysis]
     D --> F[Optimization scenarios]
     E --> F
     F --> G[Business recommendations]
