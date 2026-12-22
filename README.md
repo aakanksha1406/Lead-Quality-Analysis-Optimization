@@ -55,7 +55,6 @@ Lead quality was evaluated using four outcome categories: **Closed**, **Good** (
 flowchart LR
     A[Raw lead data] --> B[Excel cleaning and validation]
     B --> C[Power BI data model and DAX measures]
-    C --> D[Temporal analysis]
     C --> E[Segment analysis]
     D --> F[Optimization scenarios]
     E --> F
@@ -84,10 +83,8 @@ The cleaning strategy focused on preserving meaningful data rather than introduc
 
 ### 1. Lead Quality Trends Over Time
 
-<!-- Add your dashboard screenshot to images/lead-quality-trends.png, then uncomment the next line. -->
-<!-- ![Lead Quality Trends over Time](images/lead-quality-trends.png) -->
 
-The temporal analysis examined monthly acquisition volume, closure rates, outcome composition and reasons for poor-quality leads.
+The  analysis examined monthly acquisition volume, closure rates, outcome composition and reasons for poor-quality leads.
 
 - Lead volume peaked in June before declining over the following three months.
 - April recorded the highest observed closure rate, while September recorded the lowest.
@@ -141,13 +138,6 @@ This is an illustrative scenario, not a forecast. Additional closures could refl
 - Data is historical and observational; segment-level associations do not establish causality.
 - Status transition dates and the outcome snapshot date are unavailable, limiting lead maturity analysis.
 - Acquisition costs, customer income and operating expenses are unavailable; revenue estimates are gross revenue, not profit.
-- The original dataset contains 245 recorded closures, whereas the final dashboard reports 244. The scenario uses the dashboard count and the supplied lead volume; the final closure denominator should be reconciled.
-- The assignment describes a CPL increase from $30 to $33 as 20%; it is actually 10%. The model follows the explicit $33 figure.
-- The target of 294 closures is a conservative rounded objective relative to the dashboard baseline.
-
-## AI Assistance
-
-AI supported problem framing, data-cleaning guidance, Excel and DAX formulations, analytical interpretation and scenario development. It was used primarily to draft and refine the project documentation. Excel and Power BI were used to prepare the data and develop the visual analysis.
 
 ## Project Deliverables
 
@@ -155,8 +145,5 @@ AI supported problem framing, data-cleaning guidance, Excel and DAX formulations
 - Power BI dashboards
 - Project documentation and business recommendations
 
-**Data privacy:** The supplied dataset contains personal lead identifiers. Do not publish the raw dataset or personally identifiable information unless explicitly authorized; use anonymized data, aggregate outputs and dashboard screenshots instead.
 
-## Skills Demonstrated
 
-`Excel` · `Power BI` · `DAX` · `Data Cleaning` · `Exploratory Data Analysis` · `KPI Development` · `Customer Segmentation` · `Marketing Analytics` · `Statistical Interpretation` · `Scenario Analysis` · `Business Storytelling`
