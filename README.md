@@ -81,6 +81,7 @@ The cleaning strategy focused on preserving meaningful data rather than introduc
 
 ### 1. Lead Quality Trends Over Time
 
+https://github.com/aakanksha1406/Ads-Analytics/blob/main/Drivers%20of%20Lead%20Quality.png
 
 The  analysis examined monthly acquisition volume, closure rates, outcome composition and reasons for poor-quality leads.
 
