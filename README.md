@@ -81,7 +81,8 @@ The cleaning strategy focused on preserving meaningful data rather than introduc
 
 ### 1. Lead Quality Trends Over Time
 
-https://github.com/aakanksha1406/Ads-Analytics/blob/main/Drivers%20of%20Lead%20Quality.png
+<img width="881" height="495" alt="Lead Quality trends" src="https://github.com/user-attachments/assets/d3a23b01-7bf3-4011-a38c-7f5b7411d175" />
+
 
 The  analysis examined monthly acquisition volume, closure rates, outcome composition and reasons for poor-quality leads.
 
@@ -94,8 +95,8 @@ The  analysis examined monthly acquisition volume, closure rates, outcome compos
 
 ### 2. Drivers of Lead Quality
 
-<!-- Add your dashboard screenshot to images/lead-quality-drivers.png, then uncomment the next line. -->
-<!-- ![Drivers of Lead Quality](images/lead-quality-drivers.png) -->
+<img width="887" height="490" alt="Drivers of Lead Quality" src="https://github.com/user-attachments/assets/ff3bcecf-b6bd-4f2d-8fdf-168ccef5db5f" />
+
 
 Customer profiles, geographical markets, advertisement configurations and acquisition partners were evaluated using both lead volume and quality.
 
@@ -107,9 +108,6 @@ Customer profiles, geographical markets, advertisement configurations and acquis
 **Interpretation:** Debt eligibility and marketing segmentation provide useful opportunities for investigation, but observed high-performing segments should be tested at scale before reallocating substantial acquisition volume.
 
 ### 3. Lead Quality Optimization & Revenue Impact
-
-<!-- Optional: add an optimization screenshot to images/lead-quality-optimization.png and uncomment below. -->
-<!-- ![Lead Quality Optimization](images/lead-quality-optimization.png) -->
 
 A simple scenario model evaluates the additional conversions required to improve quality while maintaining the existing lead volume.
 
